@@ -1,0 +1,217 @@
+/* Seleciona todos os elementos da página */
+* {
+margin: 0; /* Remove margens padrão dos elementos */
+padding: 0; /* Remove espaçamentos internos padrão */
+box-sizing: border-box; /* Faz largura e altura incluírem padding e borda */
+}
+
+/* Estiliza o corpo inteiro da página */
+body {
+font-family: 'Poppins', sans-serif; /* Define a fonte principal do site */
+background: linear-gradient(135deg, #0f172a, #1e3a8a, #7c3aed); /* Cria fundo
+em degradê colorido */
+color: #f8fafc; /* Define a cor padrão do texto */
+min-height: 100vh; /* Garante que o body ocupe no mínimo a altura toda da tela
+*/
+line-height: 1.6; /* Melhora o espaçamento entre linhas do texto */
+}
+
+/* Estiliza header, main e footer */
+header,
+main,
+footer {
+width: 90%; /* Faz o conteúdo ocupar 90% da largura da tela */
+max-width: 1100px; /* Limita a largura máxima para não ficar muito largo */
+
+margin: 20px auto; /* Centraliza horizontalmente e adiciona espaço vertical */
+}
+
+/* Estiliza o topo da página */
+header {
+background: rgba(255, 255, 255, 0.12); /* Fundo branco transparente */
+backdrop-filter: blur(10px); /* Aplica efeito de vidro fosco */
+padding: 30px; /* Espaçamento interno */
+border-radius: 20px; /* Arredonda os cantos */
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25); /* Adiciona sombra suave */
+text-align: center; /* Centraliza o texto */
+border: 1px solid rgba(255, 255, 255, 0.2); /* Adiciona borda translúcida */
+}
+
+/* Estiliza o título principal */
+header h1 {
+font-size: 2.5rem; /* Aumenta bastante o tamanho da fonte */
+color: #ffffff; /* Define a cor branca para o título */
+margin-bottom: 10px; /* Adiciona espaço abaixo do título */
+text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3); /* Cria brilho/sombra no texto */
+}
+
+/* Estiliza o subtítulo do header */
+header p {
+font-size: 1.1rem; /* Define um tamanho de fonte agradável */
+color: #dbeafe; /* Aplica um azul claro ao texto */
+}
+
+/* Estiliza a área do menu */
+nav {
+width: 90%; /* Define largura responsiva */
+max-width: 1100px; /* Limita a largura máxima */
+margin: 20px auto; /* Centraliza e dá espaçamento */
+background: rgba(15, 23, 42, 0.75); /* Fundo escuro semitransparente */
+padding: 15px 20px; /* Espaçamento interno */
+border-radius: 16px; /* Arredonda os cantos */
+box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); /* Adiciona sombra */
+}
+
+/* Estiliza a lista do menu */
+nav ul {
+display: flex; /* Coloca os itens lado a lado */
+justify-content: center; /* Centraliza os itens horizontalmente */
+gap: 20px; /* Espaço entre os itens */
+list-style: none; /* Remove as bolinhas da lista */
+flex-wrap: wrap; /* Permite quebrar linha em telas pequenas */
+}
+
+/* Estiliza os links do menu */
+nav a {
+text-decoration: none; /* Remove sublinhado do link */
+color: #ffffff; /* Define cor branca para os links */
+font-weight: 600; /* Deixa a fonte seminegrito */
+padding: 10px 18px; /* Espaçamento interno clicável */
+border-radius: 999px; /* Deixa o botão bem arredondado */
+background: linear-gradient(90deg, #06b6d4, #3b82f6); /* Fundo degradê azul */
+
+transition: 0.3s ease; /* Suaviza animações */
+box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4); /* Adiciona sombra azul */
+}
+
+/* Efeito ao passar o mouse nos links */
+nav a:hover {
+transform: translateY(-3px) scale(1.05); /* Move levemente para cima e aumenta
+*/
+background: linear-gradient(90deg, #f43f5e, #ec4899); /* Muda o degradê para
+rosa */
+box-shadow: 0 8px 18px rgba(236, 72, 153, 0.45); /* Adiciona sombra rosa */
+}
+
+/* Estiliza o conteúdo principal */
+main {
+display: grid; /* Organiza as seções em grade */
+gap: 25px; /* Espaço entre as seções */
+}
+
+/* Estiliza cada seção */
+section {
+background: rgba(255, 255, 255, 0.12); /* Fundo claro transparente */
+backdrop-filter: blur(8px); /* Cria efeito fosco */
+padding: 25px; /* Espaçamento interno */
+border-radius: 20px; /* Arredonda as bordas */
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); /* Adiciona sombra */
+border-left: 6px solid #22d3ee; /* Adiciona faixa decorativa azul à esquerda */
+}
+/* Estiliza os títulos das seções */
+section h2 {
+font-size: 1.8rem; /* Aumenta o tamanho do subtítulo */
+margin-bottom: 20px; /* Espaço abaixo do título */
+color: #fef08a; /* Cor amarela suave */
+}
+
+/* Estiliza os artigos */
+article {
+background: rgba(15, 23, 42, 0.55); /* Fundo escuro translúcido */
+padding: 18px; /* Espaçamento interno */
+border-radius: 16px; /* Arredonda os cantos */
+margin-bottom: 15px; /* Espaçamento entre artigos */
+transition: 0.3s ease; /* Suaviza efeitos */
+border: 1px solid rgba(255, 255, 255, 0.08); /* Adiciona uma borda discreta */
+}
+
+/* Efeito ao passar o mouse sobre o artigo */
+article:hover {
+transform: translateY(-4px); /* Levanta o card levemente */
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25); /* Intensifica a sombra */
+}
+
+/* Estiliza os títulos dos artigos */
+article h3 {
+color: #67e8f9; /* Define um azul ciano vibrante */
+margin-bottom: 8px; /* Espaço abaixo do título */
+}
+
+/* Estiliza os parágrafos dos artigos */
+article p {
+color: #e2e8f0; /* Define um cinza claro para o texto */
+}
+
+/* Estiliza a tabela */
+table {
+width: 100%; /* Faz a tabela ocupar toda a largura disponível */
+border-collapse: collapse; /* Junta as bordas das células */
+margin-top: 15px; /* Espaço acima da tabela */
+overflow: hidden; /* Esconde excessos visuais */
+border-radius: 16px; /* Arredonda visualmente a tabela */
+background: rgba(15, 23, 42, 0.65); /* Fundo escuro translúcido */
+}
+
+/* Estiliza cabeçalho e células da tabela */
+th,
+td {
+padding: 15px; /* Adiciona espaço interno nas células */
+text-align: center; /* Centraliza o texto */
+border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Adiciona linha separadora */
+}
+
+/* Estiliza os títulos do cabeçalho da tabela */
+th {
+background: linear-gradient(90deg, #14b8a6, #06b6d4); /* Fundo em degradê
+verde-azulado */
+
+color: #ffffff; /* Define texto branco */
+font-weight: 700; /* Deixa o texto em negrito */
+}
+
+/* Estiliza linhas pares da tabela */
+tbody tr:nth-child(even) {
+background: rgba(255, 255, 255, 0.05); /* Destaca linhas pares com leve
+contraste */
+}
+
+/* Efeito hover nas linhas da tabela */
+tbody tr:hover {
+background: rgba(236, 72, 153, 0.2); /* Muda o fundo quando o mouse passa */
+transition: 0.3s ease; /* Suaviza a mudança de cor */
+}
+
+/* Estiliza o rodapé */
+footer {
+text-align: center; /* Centraliza o texto */
+background: rgba(255, 255, 255, 0.12); /* Fundo translúcido */
+backdrop-filter: blur(10px); /* Aplica efeito fosco */
+padding: 20px; /* Espaçamento interno */
+border-radius: 16px; /* Arredonda as bordas */
+color: #e0f2fe; /* Define cor azul bem clara */
+box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); /* Adiciona sombra */
+}
+
+footer ul{
+	display: flex; /* Coloca os itens lado a lado */
+justify-content: center; /* Centraliza os itens horizontalmente */
+gap: 20px; /* Espaço entre os itens */
+list-style: none; /* Remove as bolinhas da lista */
+flex-wrap: wrap; /* Permite quebrar linha em telas pequenas */
+}
+/* Ajusta o layout para telas menores */
+
+@media (max-width: 768px) {
+header h1 {
+font-size: 2rem; /* Reduz o tamanho do título em telas menores */
+}
+
+nav ul {
+flex-direction: column; /* Coloca os links em coluna */
+align-items: center; /* Centraliza os itens */
+}
+
+section h2 {
+font-size: 1.5rem; /* Reduz o tamanho do subtítulo */
+}
+}
